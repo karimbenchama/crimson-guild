@@ -5,3 +5,4 @@
 - 2024-04-02: clean up unused imports
 - 2024-04-05: bump dependency versions
 - 2024-04-05: add batch mint support
+- 2024-04-11: tweak gas limits in config
