@@ -8,3 +8,4 @@
 - 2024-04-11: tweak gas limits in config
 - 2024-04-11: wire up wallet connect
 - 2024-04-11: add pinata upload helper
+- 2024-04-12: wire up wallet connect
