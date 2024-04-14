@@ -10,3 +10,4 @@
 - 2024-04-11: add pinata upload helper
 - 2024-04-12: wire up wallet connect
 - 2024-04-14: add collection config
+- 2024-04-14: add pinata upload helper
